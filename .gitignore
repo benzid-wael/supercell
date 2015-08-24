@@ -54,3 +54,5 @@ docs/html
 # logs
 ######
 root*.log*
+config.bat
+node_modules

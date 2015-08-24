@@ -15,6 +15,8 @@
 # limitations under the License.
 #
 #
+import utils.transport
+import utils.session
 import sys
 
 import pytest
